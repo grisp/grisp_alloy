@@ -703,7 +703,7 @@ if declare -p ARG_SDK_LANGS >/dev/null 2>&1; then
     sdk_requirements_add "${ARG_SDK_LANGS[@]}"
 fi
 GLB_SDK_NAME="grisp_alloy_sdk"
-GLB_SDK_PARENT_DIR="/opt"
+GLB_SDK_PARENT_DIR="/opt/grisp"
 GLB_SDK_BASE_DIR="${GLB_SDK_PARENT_DIR}/${GLB_SDK_NAME}"
 
 if [[ $GLB_TOP_DIR == ${GLB_SDK_BASE_DIR}* ]]; then
